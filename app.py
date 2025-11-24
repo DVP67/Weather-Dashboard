@@ -85,7 +85,7 @@ st.markdown(page_bg_img,unsafe_allow_html=True)
 if temp > 30 or prec == 0.0:
     url_bg="sun.png"
 elif prec > 0:
-    st.image("rain.png")
+    st.image("Rain.png")
 elif humid > 90:
     st.image("Cloudy")
 elif wind > 9.1:
@@ -106,4 +106,5 @@ st.video ("https://youtu.be/D1qV5PsDoQw?si=Q6eceIufZnhIUsgj")
 
 # elif weather_c == 45 or 48:
 #     image_c = "Cloudy.png"
+
 
